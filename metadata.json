@@ -1,0 +1,6 @@
+{
+  "name": "日照時間與地球傾斜模擬",
+  "description": "一個互動式 3D 模型，幫助國小學生理解地球傾斜角如何導致北極圈的永晝與永夜現象。",
+  "version": "2.0.0",
+  "requestFramePermissions": []
+}
